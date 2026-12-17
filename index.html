@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sociedade dos Leitores</title>
+<meta name="claude:search" content="Sociedade dos Leitores: aplicativo de hábito de leitura com tema medieval. Uma coruja guardiã sobe de posto de Noviço a Mestre conforme a pessoa lê, com missão diária, chama de sequência com escudos, batalhas semanais contra vilões e vigília da vela, um Pomodoro de leitura. Tem medalhas, troféus e selos, estante com progresso em porcentagem e guia de leitura por IA, feed do Conselho com mais vendidos e notícias com fonte, curadoria e resenhas, hora dourada de leitura, Oráculo com indicações e um estúdio de bookstagram para Stories, posts, carrosséis e Reels. Parecido com Goodreads, Forest e Duolingo para livros.">
+<meta name="theme-color" content="#2a1810">
+<meta name="description" content="Registro de leitura gamificado e medieval, com coruja guardiã, medalhas, troféus, vigília da vela, feed de curadoria e estúdio de bookstagram. Funciona off-line.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Sociedade">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@0,600;1,500;1,600&family=Alegreya+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="app">
+  <header class="topbar">
+    <a class="brand" href="#hoje"><svg viewBox="0 0 120 140" aria-hidden="true"><path d="M60 4l50 16v40c0 36-24 62-50 76C34 122 10 96 10 60V20z" fill="#8c1f2c" stroke="#d9ad3c" stroke-width="7"/><g transform="translate(60 66)"><path d="M0 -26c16 0 24 12 24 28 0 18-10 28-24 28S-24 20-24 2c0-16 8-28 24-28z" fill="#c9824a"/><circle cx="-9" cy="-6" r="9" fill="#fff3e2"/><circle cx="9" cy="-6" r="9" fill="#fff3e2"/><circle cx="-9" cy="-6" r="4" fill="#2a1d14"/><circle cx="9" cy="-6" r="4" fill="#2a1d14"/><path d="M-3 2l3 6 3-6z" fill="#ff9a3c"/></g></svg><span>Sociedade<br><small>dos Leitores</small></span></a>
+    <div class="row" style="gap:8px;flex-wrap:nowrap">
+      <span id="net" class="net">On-line</span>
+      <a class="iconbtn" data-route="trofeus" href="#trofeus" aria-label="Salão dos Troféus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M7 6H4c0 3 1 5 3.5 5.5M17 6h3c0 3-1 5-3.5 5.5M12 14v4M8 21h8M9 18h6"/></svg></a>
+      <a class="iconbtn" data-route="oraculo" href="#oraculo" aria-label="Oráculo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.6L18 9.4l-4.2 1.8L12 16l-1.8-4.8L6 9.4l4.2-1.8z"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8zM5 15l.6 1.4 1.4.6-1.4.6L5 19l-.6-1.4L3 17l1.4-.6z"/></svg></a>
+      <a class="iconbtn" data-route="ajustes" href="#ajustes" aria-label="Ajustes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg></a>
+    </div>
+  </header>
+  <main id="view"><div class="wrap"><p class="muted">Abrindo os portões da Sociedade...</p></div></main>
+</div>
+<nav class="tabs" id="tabs" aria-label="Navegação"></nav>
+<script src="store.js"></script>
+<script src="art.js"></script>
+<script src="quotes.js"></script>
+<script src="ai.js"></script>
+<script src="books.js"></script>
+<script src="studio.js"></script>
+<script src="conselho.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
